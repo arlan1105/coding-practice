@@ -2,25 +2,26 @@
 
 Daily coding challenges and practice problems across multiple platforms.
 
-![Solutions](https://img.shields.io/badge/Solutions-215-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--11--30-d29922?style=flat-square)
+![Solutions](https://img.shields.io/badge/Solutions-216-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--11--30-d29922?style=flat-square)
 
 ## 📊 Overall Stats
 
 | Platform | Solutions | Share | |
 |---|---:|---:|---|
-| Codewars | 142 | 66% | `█████████████░░░░░░░` |
+| Codewars | 143 | 66% | `█████████████░░░░░░░` |
 | freeCodeCamp | 56 | 26% | `█████░░░░░░░░░░░░░░░` |
 | CodeChum | 10 | 5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Codeforces | 7 | 3% | `█░░░░░░░░░░░░░░░░░░░` |
-| **Total** | **215** | | |
+| **Total** | **216** | | |
 
 | Language | Solutions | Share |
 |---|---:|---:|
 | Python | 213 | 99% |
-| Java | 2 | 1% |
+| Java | 3 | 1% |
 
 ## 🕒 Recent Activity (last 10)
 
+- `2026-11-30` [A - Next Round](python/codeforces/158/A%20-%20Next%20Round/solution.py) · Codeforces · Python
 - `2026-11-30` [detect_ai](python/freecodecamp/detect_ai.py) · freeCodeCamp · Python
 - `2026-11-29` [A - Team](python/codeforces/231/A%20-%20Team/solution.py) · Codeforces · Python
 - `2026-11-29` [A - Bit++](python/codeforces/282/A%20-%20Bit%2B%2B/solution.py) · Codeforces · Python
@@ -30,13 +31,12 @@ Daily coding challenges and practice problems across multiple platforms.
 - `2026-11-27` [A - Watermelon](java/codeforces/4/A%20-%20Watermelon/solution.java) · Codeforces · Java
 - `2026-11-27` [are-they-the-same](python/codewars/6-kyu/are-they-the-same/are-they-the-same.py) · Codewars · Python
 - `2026-11-27` [remove-the-minimum](python/codewars/7-kyu/remove-the-minimum/remove-the-minimum.py) · Codewars · Python
-- `2026-11-27` [sum-of-the-first-nth-term-of-series](python/codewars/7-kyu/sum-of-the-first-nth-term-of-series/sum-of-the-first-nth-term-of-series.py) · Codewars · Python
 
 ## 📈 Solutions per Month
 
 ```
 2026-10  ████░░░░░░░░░░░░░░░░░░░░  31
-2026-11  ████████████████████████  179
+2026-11  ████████████████████████  180
 ```
 
 ## 📁 Platform Breakdown
@@ -62,7 +62,7 @@ Daily coding challenges and practice problems across multiple platforms.
 
 </details>
 
-### Codewars (142)
+### Codewars (143)
 
 <details>
 <summary><b>Python (141 solutions)</b></summary>
@@ -212,9 +212,10 @@ Daily coding challenges and practice problems across multiple platforms.
 </details>
 
 <details>
-<summary><b>Java (1 solutions)</b></summary>
+<summary><b>Java (2 solutions)</b></summary>
 
 - [even-or-odd](java/codewars/8-kyu/even-or-odd/even-or-odd.java)
+- [multiply](java/codewars/java/8-kyu/multiply/multiply.java)
 
 </details>
 
