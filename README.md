@@ -2,41 +2,41 @@
 
 Daily coding challenges and practice problems across multiple platforms.
 
-![Solutions](https://img.shields.io/badge/Solutions-213-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--11--29-d29922?style=flat-square)
+![Solutions](https://img.shields.io/badge/Solutions-214-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--11--30-d29922?style=flat-square)
 
 ## 📊 Overall Stats
 
 | Platform | Solutions | Share | |
 |---|---:|---:|---|
-| Codewars | 142 | 67% | `█████████████░░░░░░░` |
-| freeCodeCamp | 55 | 26% | `█████░░░░░░░░░░░░░░░` |
+| Codewars | 142 | 66% | `█████████████░░░░░░░` |
+| freeCodeCamp | 56 | 26% | `█████░░░░░░░░░░░░░░░` |
 | CodeChum | 10 | 5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Codeforces | 6 | 3% | `█░░░░░░░░░░░░░░░░░░░` |
-| **Total** | **213** | | |
+| **Total** | **214** | | |
 
 | Language | Solutions | Share |
 |---|---:|---:|
-| Python | 211 | 99% |
+| Python | 212 | 99% |
 | Java | 2 | 1% |
 
 ## 🕒 Recent Activity (last 10)
 
+- `2026-11-30` [detect_ai](python/freecodecamp/detect_ai.py) · freeCodeCamp · Python
 - `2026-11-29` [A - Team](python/codeforces/231/A%20-%20Team/solution.py) · Codeforces · Python
 - `2026-11-29` [A - Bit++](python/codeforces/282/A%20-%20Bit%2B%2B/solution.py) · Codeforces · Python
+- `2026-11-29` [C - Registration System](python/codeforces/4/C%20-%20Registration%20System/solution.py) · Codeforces · Python
 - `2026-11-27` [A - Watermelon](python/codeforces/4/A%20-%20Watermelon/solution.txt) · Codeforces · Python
 - `2026-11-27` [A - Way Too Long Words](python/codeforces/71/A%20-%20Way%20Too%20Long%20Words/solution.txt) · Codeforces · Python
 - `2026-11-27` [A - Watermelon](java/codeforces/4/A%20-%20Watermelon/solution.java) · Codeforces · Java
 - `2026-11-27` [are-they-the-same](python/codewars/6-kyu/are-they-the-same/are-they-the-same.py) · Codewars · Python
 - `2026-11-27` [remove-the-minimum](python/codewars/7-kyu/remove-the-minimum/remove-the-minimum.py) · Codewars · Python
 - `2026-11-27` [sum-of-the-first-nth-term-of-series](python/codewars/7-kyu/sum-of-the-first-nth-term-of-series/sum-of-the-first-nth-term-of-series.py) · Codewars · Python
-- `2026-11-27` [testing-1-2-3](python/codewars/7-kyu/testing-1-2-3/testing-1-2-3.py) · Codewars · Python
-- `2026-11-27` [removing-elements](python/codewars/8-kyu/removing-elements/removing-elements.py) · Codewars · Python
 
 ## 📈 Solutions per Month
 
 ```
 2026-10  ████░░░░░░░░░░░░░░░░░░░░  31
-2026-11  ████████████████████████  177
+2026-11  ████████████████████████  179
 ```
 
 ## 📁 Platform Breakdown
@@ -217,10 +217,10 @@ Daily coding challenges and practice problems across multiple platforms.
 
 </details>
 
-### freeCodeCamp (55)
+### freeCodeCamp (56)
 
 <details>
-<summary><b>Python (55 solutions)</b></summary>
+<summary><b>Python (56 solutions)</b></summary>
 
 - [adjust_thermostat](python/freecodecamp/adjust_thermostat.py)
 - [array_diff](python/freecodecamp/array_diff.py)
@@ -234,6 +234,7 @@ Daily coding challenges and practice problems across multiple platforms.
 - [count](python/freecodecamp/count.py)
 - [count_char](python/freecodecamp/count_char.py)
 - [count_rectangles](python/freecodecamp/count_rectangles.py)
+- [detect_ai](python/freecodecamp/detect_ai.py)
 - [digits_or_letters](python/freecodecamp/digits_or_letters.py)
 - [dive](python/freecodecamp/dive.py)
 - [duration_formatter](python/freecodecamp/duration_formatter.py)
