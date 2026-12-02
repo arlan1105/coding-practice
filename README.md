@@ -2,26 +2,28 @@
 
 Daily coding challenges and practice problems across multiple platforms.
 
-![Solutions](https://img.shields.io/badge/Solutions-218-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--12--02-d29922?style=flat-square)
+![Solutions](https://img.shields.io/badge/Solutions-219-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--12--02-d29922?style=flat-square)
 
 ## 📊 Overall Stats
 
 | Platform | Solutions | Share | |
 |---|---:|---:|---|
-| Codewars | 143 | 66% | `█████████████░░░░░░░` |
-| freeCodeCamp | 56 | 26% | `█████░░░░░░░░░░░░░░░` |
+| Codewars | 143 | 65% | `█████████████░░░░░░░` |
+| freeCodeCamp | 57 | 26% | `█████░░░░░░░░░░░░░░░` |
 | CodeChum | 10 | 5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Codeforces | 9 | 4% | `█░░░░░░░░░░░░░░░░░░░` |
-| **Total** | **218** | | |
+| **Total** | **219** | | |
 
 | Language | Solutions | Share |
 |---|---:|---:|
-| Python | 215 | 99% |
+| Python | 216 | 99% |
 | Java | 3 | 1% |
 
 ## 🕒 Recent Activity (last 10)
 
 - `2026-12-02` [A - Domino piling](python/codeforces/50/A%20-%20Domino%20piling/solution.py) · Codeforces · Python
+- `2026-12-02` [A - Young Physicist](python/codeforces/69/A%20-%20Young%20Physicist/solution.py) · Codeforces · Python
+- `2026-12-02` [covert_to_km](python/freecodecamp/covert_to_km.py) · freeCodeCamp · Python
 - `2026-11-30` [A - Next Round](python/codeforces/158/A%20-%20Next%20Round/solution.py) · Codeforces · Python
 - `2026-11-30` [multiply](java/codewars/java/8-kyu/multiply/multiply.java) · Codewars · Java
 - `2026-11-30` [detect_ai](python/freecodecamp/detect_ai.py) · freeCodeCamp · Python
@@ -29,15 +31,13 @@ Daily coding challenges and practice problems across multiple platforms.
 - `2026-11-29` [A - Bit++](python/codeforces/282/A%20-%20Bit%2B%2B/solution.py) · Codeforces · Python
 - `2026-11-29` [C - Registration System](python/codeforces/4/C%20-%20Registration%20System/solution.py) · Codeforces · Python
 - `2026-11-27` [A - Watermelon](python/codeforces/4/A%20-%20Watermelon/solution.txt) · Codeforces · Python
-- `2026-11-27` [A - Way Too Long Words](python/codeforces/71/A%20-%20Way%20Too%20Long%20Words/solution.txt) · Codeforces · Python
-- `2026-11-27` [A - Watermelon](java/codeforces/4/A%20-%20Watermelon/solution.java) · Codeforces · Java
 
 ## 📈 Solutions per Month
 
 ```
 2026-10  ████░░░░░░░░░░░░░░░░░░░░  31
 2026-11  ████████████████████████  181
-2026-12  ░░░░░░░░░░░░░░░░░░░░░░░░  1
+2026-12  ░░░░░░░░░░░░░░░░░░░░░░░░  3
 ```
 
 ## 📁 Platform Breakdown
@@ -222,10 +222,10 @@ Daily coding challenges and practice problems across multiple platforms.
 
 </details>
 
-### freeCodeCamp (56)
+### freeCodeCamp (57)
 
 <details>
-<summary><b>Python (56 solutions)</b></summary>
+<summary><b>Python (57 solutions)</b></summary>
 
 - [adjust_thermostat](python/freecodecamp/adjust_thermostat.py)
 - [array_diff](python/freecodecamp/array_diff.py)
@@ -239,6 +239,7 @@ Daily coding challenges and practice problems across multiple platforms.
 - [count](python/freecodecamp/count.py)
 - [count_char](python/freecodecamp/count_char.py)
 - [count_rectangles](python/freecodecamp/count_rectangles.py)
+- [covert_to_km](python/freecodecamp/covert_to_km.py)
 - [detect_ai](python/freecodecamp/detect_ai.py)
 - [digits_or_letters](python/freecodecamp/digits_or_letters.py)
 - [dive](python/freecodecamp/dive.py)
