@@ -2,25 +2,26 @@
 
 Daily coding challenges and practice problems across multiple platforms.
 
-![Solutions](https://img.shields.io/badge/Solutions-220-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--12--02-d29922?style=flat-square)
+![Solutions](https://img.shields.io/badge/Solutions-221-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--12--07-d29922?style=flat-square)
 
 ## 📊 Overall Stats
 
 | Platform | Solutions | Share | |
 |---|---:|---:|---|
-| Codewars | 144 | 65% | `█████████████░░░░░░░` |
+| Codewars | 145 | 66% | `█████████████░░░░░░░` |
 | freeCodeCamp | 57 | 26% | `█████░░░░░░░░░░░░░░░` |
 | CodeChum | 10 | 5% | `█░░░░░░░░░░░░░░░░░░░` |
 | Codeforces | 9 | 4% | `█░░░░░░░░░░░░░░░░░░░` |
-| **Total** | **220** | | |
+| **Total** | **221** | | |
 
 | Language | Solutions | Share |
 |---|---:|---:|
 | Python | 216 | 98% |
-| Java | 4 | 2% |
+| Java | 5 | 2% |
 
 ## 🕒 Recent Activity (last 10)
 
+- `2026-12-07` [vowel-count](java/codewars/java/7-kyu/vowel-count/vowel-count.java) · Codewars · Java
 - `2026-12-02` [A - Domino piling](python/codeforces/50/A%20-%20Domino%20piling/solution.py) · Codeforces · Python
 - `2026-12-02` [A - Young Physicist](python/codeforces/69/A%20-%20Young%20Physicist/solution.py) · Codeforces · Python
 - `2026-12-02` [covert_to_km](python/freecodecamp/covert_to_km.py) · freeCodeCamp · Python
@@ -30,14 +31,13 @@ Daily coding challenges and practice problems across multiple platforms.
 - `2026-11-29` [A - Team](python/codeforces/231/A%20-%20Team/solution.py) · Codeforces · Python
 - `2026-11-29` [A - Bit++](python/codeforces/282/A%20-%20Bit%2B%2B/solution.py) · Codeforces · Python
 - `2026-11-29` [C - Registration System](python/codeforces/4/C%20-%20Registration%20System/solution.py) · Codeforces · Python
-- `2026-11-27` [A - Watermelon](python/codeforces/4/A%20-%20Watermelon/solution.txt) · Codeforces · Python
 
 ## 📈 Solutions per Month
 
 ```
 2026-10  ████░░░░░░░░░░░░░░░░░░░░  31
 2026-11  ████████████████████████  181
-2026-12  ░░░░░░░░░░░░░░░░░░░░░░░░  3
+2026-12  █░░░░░░░░░░░░░░░░░░░░░░░  4
 ```
 
 ## 📁 Platform Breakdown
@@ -65,7 +65,7 @@ Daily coding challenges and practice problems across multiple platforms.
 
 </details>
 
-### Codewars (144)
+### Codewars (145)
 
 <details>
 <summary><b>Python (141 solutions)</b></summary>
@@ -215,9 +215,10 @@ Daily coding challenges and practice problems across multiple platforms.
 </details>
 
 <details>
-<summary><b>Java (3 solutions)</b></summary>
+<summary><b>Java (4 solutions)</b></summary>
 
 - [even-or-odd](java/codewars/8-kyu/even-or-odd/even-or-odd.java)
+- [disemvowel-trolls](java/codewars/java/7-kyu/disemvowel-trolls/disemvowel-trolls.java)
 - [vowel-count](java/codewars/java/7-kyu/vowel-count/vowel-count.java)
 - [multiply](java/codewars/java/8-kyu/multiply/multiply.java)
 
