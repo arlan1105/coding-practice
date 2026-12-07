@@ -22,6 +22,7 @@ Daily coding challenges and practice problems across multiple platforms.
 ## 🕒 Recent Activity (last 10)
 
 - `2026-12-07` [disemvowel-trolls](java/codewars/java/7-kyu/disemvowel-trolls/disemvowel-trolls.java) · Codewars · Java
+- `2026-12-07` [square-every-digit](java/codewars/java/7-kyu/square-every-digit/square-every-digit.java) · Codewars · Java
 - `2026-12-07` [vowel-count](java/codewars/java/7-kyu/vowel-count/vowel-count.java) · Codewars · Java
 - `2026-12-02` [A - Domino piling](python/codeforces/50/A%20-%20Domino%20piling/solution.py) · Codeforces · Python
 - `2026-12-02` [A - Young Physicist](python/codeforces/69/A%20-%20Young%20Physicist/solution.py) · Codeforces · Python
@@ -30,14 +31,13 @@ Daily coding challenges and practice problems across multiple platforms.
 - `2026-11-30` [multiply](java/codewars/java/8-kyu/multiply/multiply.java) · Codewars · Java
 - `2026-11-30` [detect_ai](python/freecodecamp/detect_ai.py) · freeCodeCamp · Python
 - `2026-11-29` [A - Team](python/codeforces/231/A%20-%20Team/solution.py) · Codeforces · Python
-- `2026-11-29` [A - Bit++](python/codeforces/282/A%20-%20Bit%2B%2B/solution.py) · Codeforces · Python
 
 ## 📈 Solutions per Month
 
 ```
 2026-10  ████░░░░░░░░░░░░░░░░░░░░  31
 2026-11  ████████████████████████  181
-2026-12  █░░░░░░░░░░░░░░░░░░░░░░░  5
+2026-12  █░░░░░░░░░░░░░░░░░░░░░░░  6
 ```
 
 ## 📁 Platform Breakdown
