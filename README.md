@@ -2,25 +2,26 @@
 
 Daily coding challenges and practice problems across multiple platforms.
 
-![Solutions](https://img.shields.io/badge/Solutions-222-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--12--07-d29922?style=flat-square)
+![Solutions](https://img.shields.io/badge/Solutions-223-2ea44f?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-4-0969da?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-2-8250df?style=flat-square) ![Last solved](https://img.shields.io/badge/Last%20solved-2026--12--16-d29922?style=flat-square)
 
 ## 📊 Overall Stats
 
 | Platform | Solutions | Share | |
 |---|---:|---:|---|
-| Codewars | 146 | 66% | `█████████████░░░░░░░` |
-| freeCodeCamp | 57 | 26% | `█████░░░░░░░░░░░░░░░` |
-| CodeChum | 10 | 5% | `█░░░░░░░░░░░░░░░░░░░` |
+| Codewars | 146 | 65% | `█████████████░░░░░░░` |
+| freeCodeCamp | 58 | 26% | `█████░░░░░░░░░░░░░░░` |
+| CodeChum | 10 | 4% | `█░░░░░░░░░░░░░░░░░░░` |
 | Codeforces | 9 | 4% | `█░░░░░░░░░░░░░░░░░░░` |
-| **Total** | **222** | | |
+| **Total** | **223** | | |
 
 | Language | Solutions | Share |
 |---|---:|---:|
-| Python | 216 | 97% |
+| Python | 217 | 97% |
 | Java | 6 | 3% |
 
 ## 🕒 Recent Activity (last 10)
 
+- `2026-12-16` [has_consonant_count](python/freecodecamp/has_consonant_count.py) · freeCodeCamp · Python
 - `2026-12-07` [disemvowel-trolls](java/codewars/java/7-kyu/disemvowel-trolls/disemvowel-trolls.java) · Codewars · Java
 - `2026-12-07` [square-every-digit](java/codewars/java/7-kyu/square-every-digit/square-every-digit.java) · Codewars · Java
 - `2026-12-07` [vowel-count](java/codewars/java/7-kyu/vowel-count/vowel-count.java) · Codewars · Java
@@ -30,14 +31,13 @@ Daily coding challenges and practice problems across multiple platforms.
 - `2026-11-30` [A - Next Round](python/codeforces/158/A%20-%20Next%20Round/solution.py) · Codeforces · Python
 - `2026-11-30` [multiply](java/codewars/java/8-kyu/multiply/multiply.java) · Codewars · Java
 - `2026-11-30` [detect_ai](python/freecodecamp/detect_ai.py) · freeCodeCamp · Python
-- `2026-11-29` [A - Team](python/codeforces/231/A%20-%20Team/solution.py) · Codeforces · Python
 
 ## 📈 Solutions per Month
 
 ```
 2026-10  ████░░░░░░░░░░░░░░░░░░░░  31
 2026-11  ████████████████████████  181
-2026-12  █░░░░░░░░░░░░░░░░░░░░░░░  6
+2026-12  █░░░░░░░░░░░░░░░░░░░░░░░  7
 ```
 
 ## 📁 Platform Breakdown
@@ -225,10 +225,10 @@ Daily coding challenges and practice problems across multiple platforms.
 
 </details>
 
-### freeCodeCamp (57)
+### freeCodeCamp (58)
 
 <details>
-<summary><b>Python (57 solutions)</b></summary>
+<summary><b>Python (58 solutions)</b></summary>
 
 - [adjust_thermostat](python/freecodecamp/adjust_thermostat.py)
 - [array_diff](python/freecodecamp/array_diff.py)
@@ -257,6 +257,7 @@ Daily coding challenges and practice problems across multiple platforms.
 - [get_headings](python/freecodecamp/get_headings.py)
 - [get_longest_word](python/freecodecamp/get_longest_word.py)
 - [get_weekday](python/freecodecamp/get_weekday.py)
+- [has_consonant_count](python/freecodecamp/has_consonant_count.py)
 - [has_exoplanet](python/freecodecamp/has_exoplanet.py)
 - [hex_to_decimal](python/freecodecamp/hex_to_decimal.py)
 - [image_search](python/freecodecamp/image_search.py)
